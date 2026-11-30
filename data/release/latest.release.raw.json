@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 80180,
       "digest": "sha256:912a6d3bcdade6187c9842d6705e0700767e59bc08391b077b1f61ce52c4a91f",
-      "download_count": 47,
+      "download_count": 48,
       "created_at": "2026-05-12T17:21:52Z",
       "updated_at": "2026-05-12T17:21:52Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto-1.4.0.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5655172,
       "digest": "sha256:64ccfb3755c9c39238d5ee681c94ac3d35d629b9102a3628ab57ce636b28e1b1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-05-12T17:21:53Z",
       "updated_at": "2026-05-12T17:21:54Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_arm64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6171876,
       "digest": "sha256:e513c50456322d8b1c155021d1687789dc13ede267f84d0b5092d7939fb78fe6",
-      "download_count": 223,
+      "download_count": 224,
       "created_at": "2026-05-12T17:21:50Z",
       "updated_at": "2026-05-12T17:21:51Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_linux_amd64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 5658885,
       "digest": "sha256:37cdd46bb9afc70b65bc42cd17d0d07a22d9b47a1af04cb9f4bf1f9e7102dd0d",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-05-12T17:21:50Z",
       "updated_at": "2026-05-12T17:21:51Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_linux_arm64.tar.gz"
