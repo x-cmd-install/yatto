@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5642419,
       "digest": "sha256:ad4b0031105f10c17c803d2ae9ee33d0e3a9139b3b66df02ead1177643d930a7",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-05-12T17:21:53Z",
       "updated_at": "2026-05-12T17:21:54Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto-1.4.0-1.aarch64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6168948,
       "digest": "sha256:2ed5e57be8eaeae6990c6eee9b28ec1da17cd4bb6e0f6b113f34c8bbc9db4e02",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-05-12T17:21:54Z",
       "updated_at": "2026-05-12T17:21:54Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1205,
       "digest": "sha256:de1113c659d436e217b7e6675db202fab12a6196cd4ddd35cdf158857b905220",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-05-12T17:21:54Z",
       "updated_at": "2026-05-12T17:21:54Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_checksums.txt"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10067,
       "digest": "sha256:785e50e52f5f40d5d43f3ccbaba49af545f3000818e293857738712c12a8f0dc",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-05-12T17:21:54Z",
       "updated_at": "2026-05-12T17:21:55Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_checksums.txt.sig.bundle"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6171876,
       "digest": "sha256:e513c50456322d8b1c155021d1687789dc13ede267f84d0b5092d7939fb78fe6",
-      "download_count": 230,
+      "download_count": 231,
       "created_at": "2026-05-12T17:21:50Z",
       "updated_at": "2026-05-12T17:21:51Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_linux_amd64.tar.gz"
