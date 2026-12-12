@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5898951,
       "digest": "sha256:19eb190abb0b307b88061d5c5ca23091e02c427e101a2b07d8c41662a0bf0c3b",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-05-12T17:21:53Z",
       "updated_at": "2026-05-12T17:21:53Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_aarch64.apk"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1205,
       "digest": "sha256:de1113c659d436e217b7e6675db202fab12a6196cd4ddd35cdf158857b905220",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-05-12T17:21:54Z",
       "updated_at": "2026-05-12T17:21:54Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_checksums.txt"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10067,
       "digest": "sha256:785e50e52f5f40d5d43f3ccbaba49af545f3000818e293857738712c12a8f0dc",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-05-12T17:21:54Z",
       "updated_at": "2026-05-12T17:21:55Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_checksums.txt.sig.bundle"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6256278,
       "digest": "sha256:8ead04abd95de20da624e7717ac176fdc4ffbd4825265329b99542f2f06b73b4",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-05-12T17:21:52Z",
       "updated_at": "2026-05-12T17:21:52Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_darwin_amd64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5876486,
       "digest": "sha256:67c8d1f88c530623ffb0ab85f35dcb2575e3e1e9709c8945020b6d3442721006",
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2026-05-12T17:21:50Z",
       "updated_at": "2026-05-12T17:21:52Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_darwin_arm64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6171876,
       "digest": "sha256:e513c50456322d8b1c155021d1687789dc13ede267f84d0b5092d7939fb78fe6",
-      "download_count": 244,
+      "download_count": 246,
       "created_at": "2026-05-12T17:21:50Z",
       "updated_at": "2026-05-12T17:21:51Z",
       "browser_download_url": "https://github.com/handlebargh/yatto/releases/download/v1.4.0/yatto_1.4.0_linux_amd64.tar.gz"
